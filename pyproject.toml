@@ -1,0 +1,22 @@
+[project]
+name = "goit-pyweb-hw-17"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Bomber99-debug",email = "andreyrybchenko16@gmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "lxml (>=6.1.1,<7.0.0)",
+    "requests (>=2.34.2,<3.0.0)",
+    "beautifulsoup4 (>=4.14.3,<5.0.0)",
+    "redis (>=7.4.0,<8.0.0)",
+    "redis-lru (>=0.1.2,<0.2.0)",
+    "mongoengine (>=0.29.3,<0.30.0)",
+    "scrapy (>=2.16.0,<3.0.0)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
