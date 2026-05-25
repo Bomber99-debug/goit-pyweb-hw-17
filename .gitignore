@@ -225,3 +225,4 @@ alembic/
 alembic.ini
 
 config.ini
+results/
